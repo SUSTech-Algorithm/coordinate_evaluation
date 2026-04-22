@@ -1,0 +1,19 @@
+# 评估配置
+
+# 数据源 (rosbag模式)
+bag_path: '/home/fjienan/Desktop/workspace/coordinate_evaluation/src/coordinate_error_measurement/rosbag2_2026_03_27-22_09_07'
+estimated_topic: '/lio/robo/odom'
+reference_topic: '/goal_pose'
+
+# 或 CSV模式 (二选一)
+# estimated_csv: 'estimated.csv'
+# reference_csv: 'reference.csv'
+
+# 同步参数
+sync_tolerance_ms: 50.0
+
+# 对齐参数（-1表示用全部数据）
+min_samples: -1
+
+# 输出
+output_dir: './output'

@@ -1,0 +1,5 @@
+# 外参配置：translation + quaternion_xyzw
+# 用于将估计轨迹映射到参考轨迹定义下
+
+translation: [0.0, 0.0, 0.0]
+quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]
